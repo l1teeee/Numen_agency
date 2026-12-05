@@ -22,7 +22,7 @@ const displayFont = Righteous({
 const SITE_TITLE = "Numen Agency | Digital Agency from El Salvador - Web, SaaS & AI";
 const SITE_DESCRIPTION =
   "Digital agency from El Salvador. We design and build web, SaaS and AI products. 12+ projects delivered, from concept to production in 4-8 weeks.";
-const SHARE_IMAGE = "/og-numen.jpg";
+const SHARE_IMAGE = "/og-numen-ice.jpg";
 
 export const viewport: Viewport = {
   width: "device-width",

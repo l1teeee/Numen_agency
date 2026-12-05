@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/og-numen.jpg',
+        url: '/og-numen-ice.jpg',
         width: 1200,
         height: 630,
         alt: 'Numen Agency - Live projects',
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title,
     description,
-    images: ['/og-numen.jpg'],
+    images: ['/og-numen-ice.jpg'],
   },
 }
 
