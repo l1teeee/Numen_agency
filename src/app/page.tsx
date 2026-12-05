@@ -33,7 +33,7 @@ const jsonLd = {
         width: 512,
         height: 512,
       },
-      image: `${SITE_URL}/og-numen.jpg`,
+      image: `${SITE_URL}/og-numen-ice.jpg`,
       email: "contact@delta-numen.com",
       description: `Digital agency from El Salvador. We design and build web, SaaS and AI products. ${companyStats[0].display} projects delivered, ${companyStats[2].display} products in production.`,
       slogan: "We design and build web, SaaS and AI.",
