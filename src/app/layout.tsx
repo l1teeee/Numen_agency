@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { Plus_Jakarta_Sans, Righteous } from "next/font/google";
 import "lenis/dist/lenis.css";
 import "./globals.css";
 import { Providers } from "@/components/providers";
@@ -11,6 +11,12 @@ const font = Plus_Jakarta_Sans({
   variable: "--font-sans",
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700", "800"],
+});
+
+const displayFont = Righteous({
+  variable: "--font-display",
+  subsets: ["latin"],
+  weight: "400",
 });
 
 const SITE_TITLE = "Numen Agency | Digital Agency from El Salvador - Web, SaaS & AI";
@@ -60,11 +66,11 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/favicon.svg", type: "image/svg+xml" },
-      { url: "/favicon.png" },
+      { url: "/favicon-n.svg", type: "image/svg+xml" },
+      { url: "/favicon-n.png" },
     ],
-    shortcut: "/favicon.png",
-    apple: "/favicon.png",
+    shortcut: "/favicon-n.png",
+    apple: "/favicon-n.png",
   },
   openGraph: {
     title: SITE_TITLE,
@@ -107,7 +113,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${font.variable} h-full antialiased`} suppressHydrationWarning>
+    <html lang="en" className={`${font.variable} ${displayFont.variable} h-full antialiased`} suppressHydrationWarning>
       <body className="min-h-full flex flex-col">
         <Providers>{children}</Providers>
         <Analytics />
