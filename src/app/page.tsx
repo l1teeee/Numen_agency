@@ -29,7 +29,7 @@ const jsonLd = {
       url: SITE_URL,
       logo: {
         "@type": "ImageObject",
-        url: `${SITE_URL}/favicon.png`,
+        url: `${SITE_URL}/favicon-n.png`,
         width: 512,
         height: 512,
       },

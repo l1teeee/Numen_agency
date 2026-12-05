@@ -10,7 +10,7 @@ import { SectionFocusFade } from './editorial-shell'
 
 const EASE = [0.22, 1, 0.36, 1] as const
 
-const HERO_VIDEO_SRC = '/6466848-hd_1920_1080_30fps.mp4'
+const HERO_VIDEO_SRC = '/hero-ice.mp4'
 
 export function HeroSection() {
   const { t } = useLang()
@@ -40,9 +40,9 @@ export function HeroSection() {
             playsInline
             preload="auto"
             aria-hidden="true"
-            className="absolute inset-0 h-full w-full object-cover object-[72%_50%] grayscale"
+            className="absolute inset-0 h-full w-full object-cover object-center grayscale"
           />
-          <h1 className="absolute bottom-[4.25rem] left-3 text-black sm:bottom-6 sm:left-6 lg:bottom-8 lg:left-8">
+          <h1 className="absolute bottom-[4.25rem] left-3 text-white mix-blend-difference sm:bottom-6 sm:left-6 lg:bottom-8 lg:left-8">
             <HeroWordmark />
             <span className="mt-3 block text-[clamp(11.5px,3.4vw,13px)] font-medium leading-snug sm:mt-4 sm:text-base">
               {t.hero.summary.map((line) => (
